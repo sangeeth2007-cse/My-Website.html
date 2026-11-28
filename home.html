@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUDGETWISE</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            overflow-x: hidden;
+        }
+        header {
+            background-color: #2e7d32;
+            width: 100%;
+            display: block;
+        }
+        .logo {
+            background-color: #333;
+            color: white;
+            font-weight: bold;
+            padding: 12px 20px;
+        }
+        nav {
+            background-color: #2e7d32;
+            padding: 10px 20px;
+        }
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-family: sans-serif;
+            font-size: 16px;
+            padding: 8px 12px;
+            border-radius: 4px;
+            transition: background-color 0.3s ease;
+        }
+        nav a:hover {
+            background-color: #1b5e20;
+        }
+        .hero-section {
+            margin-bottom: 30px;
+            width: 100%;
+        }
+        .image-container {
+            position: relative;
+            width: 100%;
+        }
+        .image-container img {
+            width: 100%;
+            height: 60vh;
+            object-fit: cover;
+            display: block;
+        }
+        .overlay-text {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            color: rgb(253, 252, 252);
+            padding: 10px 15px;
+            text-shadow: 2px 2px 5px rgba(red, green, blue, alpha);
+        }
+        .big-text {
+            font-size: clamp(26px,4vw,50px);
+            font-weight: normal;
+        }
+        .small-text {
+            font-size: clamp(16px,2vw,25px);
+        }
+        .content-section {
+            padding: 20px 5%;
+        }
+        .below-description {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #555555;
+            margin-top: 8px;
+            width: 100%;
+        }
+        .floating-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+            background-color: #007bff;
+            color: #ffffff;
+            padding: 15px 25px;
+            font-family: Arial;
+            font-size: 16px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">BUDGETWISE</div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="details.html">Details</a></li>
+                <li><a href="plan.html">Services</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="hero-section">
+        <div class="image-container">
+            <img src="nature.jpg" alt="Scenic mountain landscape">
+            <div class="overlay-text">
+                <span class="big-text">Explore The World Without Fear</span><br>
+                <span class="small-text">How can we help you?</span>
+            </div>
+        </div>
+        <div class="content-section">
+            <h2>Welcome to the Website</h2>
+            <p class="below-description">
+                BudgetWise is a smart travel planning website that helps users discover 
+                affordable travel destinations based on their available budget. It recommends 
+                Local, National, and International trips by considering travel expenses, accommodation, 
+                transportation, and duration. It also provides destination comparisons, estimated costs, 
+                interactive route maps, and personalized travel itineraries to help users plan enjoyable 
+                trips without exceeding their budget.
+            </p>
+        </div>
+    </div>
+    <a href="plan.html" class="floating-btn">Plan a trip</a>
+</body>
+</html>
